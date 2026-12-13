@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="d1xample — Steam, Discord, Discord potato clnx, My GTA 5 FAMQ">
+  <title>d1xample</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/jpeg" href="assets/crest.jpg">
+  <meta name="theme-color" content="#020202">
+  <script src="motion.js" defer></script>
+</head>
+<body id="top">
+  <svg class="svg-defs" aria-hidden="true" hidden>
+    <symbol id="ic-steam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="15.5" cy="8.5" r="3.5"/>
+      <circle cx="8" cy="16.5" r="2.5"/>
+      <path d="M12.3 10.1L9.5 14.5M3 13.5L5.7 15.3M15.5 12L10.4 17.5"/>
+    </symbol>
+    <symbol id="ic-discord" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8.5 6.2C9.6 5.9 10.8 5.8 12 5.8C13.2 5.8 14.4 5.9 15.5 6.2L16.3 5.2C17.8 5.6 19.2 6.3 20.3 7.3C21.5 10.3 21.8 13.6 21.1 17C19.6 18.1 17.9 18.8 16.2 19.2L15.1 17.4C14.1 17.7 13.1 17.9 12 17.9C10.9 17.9 9.9 17.7 8.9 17.4L7.8 19.2C6.1 18.8 4.4 18.1 2.9 17C2.2 13.6 2.5 10.3 3.7 7.3C4.8 6.3 6.2 5.6 7.7 5.2L8.5 6.2Z"/>
+      <circle cx="9.2" cy="12.2" r="1.1"/>
+      <circle cx="14.8" cy="12.2" r="1.1"/>
+    </symbol>
+    <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7M9 7H17V15"/>
+    </symbol>
+  </svg>
+  <canvas class="storm-canvas" aria-hidden="true"></canvas>
+  <div class="pulse-beam" aria-hidden="true"></div>
+  <a class="skip" href="#profiles">К ссылкам</a>
+  <header class="mast wrap">
+    <a class="brand" href="#top"><svg class="brand-mark brand-eye" viewBox="0 0 36 24" width="30" height="20" fill="none" aria-hidden="true"><defs><clipPath id="ic-eye-clip"><path d="M3.2 12C8.4 5.8 13.2 4.6 18 4.6C22.8 4.6 27.6 5.8 32.8 12C27.6 18.2 22.8 19.4 18 19.4C13.2 19.4 8.4 18.2 3.2 12Z"/></clipPath></defs><path class="eye-wings" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" d="M0.6 12H4.2M31.8 12H35.4M18 1.2V3.6M18 20.4V22.8"/><g class="eye-aperture"><path class="eye-contour" fill="#020202" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" d="M3.2 12C8.4 5.8 13.2 4.6 18 4.6C22.8 4.6 27.6 5.8 32.8 12C27.6 18.2 22.8 19.4 18 19.4C13.2 19.4 8.4 18.2 3.2 12Z"/><path stroke="currentColor" stroke-width="1.05" stroke-linecap="round" d="M11.6 5.9L10.1 3.4M24.4 5.9L25.9 3.4M12.2 18.2L11 20.3M23.8 18.2L25 20.3"/><g clip-path="url(#ic-eye-clip)"><g class="eye-iris"><circle cx="18" cy="12" r="4.6" fill="rgba(255,255,255,0.12)" stroke="currentColor" stroke-width="1.2"/><circle cx="18" cy="12" r="2.7" stroke="currentColor" stroke-width="0.65" opacity="0.6"/><path class="eye-pupil" fill="currentColor" d="M18 8.2L19.4 12L18 15.8L16.6 12Z"/><circle cx="19.3" cy="10.4" r="0.65" fill="#020202"/></g></g></g></svg><span>d1xample</span></a>
+    <div class="mast-meta">
+      <span id="meta-clock" class="mast-clock" aria-live="off">--:--</span>
+      <button type="button" id="motion-toggle" class="quiet-btn" aria-label="Пауза анимаций" aria-pressed="false">Пауза</button>
+    </div>
+  </header>
+  <main class="stage wrap">
+    <div class="hero viewport-grid">
+      <div class="relic signature">
+        <svg class="arch-svg" viewBox="0 0 420 520" fill="none" aria-hidden="true">
+          <path class="arch-line arch-outer" d="M36 508V210C36 104 114 26 210 26C306 26 384 104 384 210V508"/>
+          <path class="arch-line arch-mid" d="M58 508V214C58 122 126 50 210 50C294 50 362 122 362 214V508"/>
+          <path class="arch-line arch-inner" d="M82 508V218C82 138 139 74 210 74C281 74 338 138 338 218V508"/>
+          <path class="arch-line arch-rib" d="M210 14V508M124 88V508M296 88V508"/>
+        </svg>
+        <div class="crest-trigger">
+          <span class="sigil"><img src="assets/rose.jpg" alt="Хромированная подпись d1xample и чёрная роза" width="1024" height="1024"></span>
+          <span class="ring ring-outer" aria-hidden="true"></span>
+          <span class="ring ring-inner" aria-hidden="true"></span>
+        </div>
+        <div class="sparkles" aria-hidden="true"></div>
+      </div>
+      <div class="hub-panel">
+        <div class="hub-intro">
+          <h1 id="hero-title" class="hero-kicker"><span>Links</span></h1>
+        </div>
+        <section id="profiles" aria-label="Мои ссылки">
+          <div class="profiles">
+            <article class="forged has-link" data-platform="steam" data-hosts="steamcommunity.com" data-name="Steam">
+              <span class="row-idx" aria-hidden="true">01</span>
+              <span class="platform-mark" aria-hidden="true"><svg width="19" height="19"><use href="#ic-steam"/></svg></span>
+              <div class="profile-info"><h3>Steam</h3><span class="unlisted" hidden>Не указано</span></div>
+              <a href="https://steamcommunity.com/id/d1xample/" target="_blank" rel="noopener noreferrer">Открыть <svg class="link-arrow" aria-hidden="true" width="14" height="14"><use href="#ic-arrow"/></svg></a>
+            </article>
+            <article class="forged has-link" data-platform="discord" data-hosts="discord.gg discord.com discordapp.com" data-name="Discord">
+              <span class="row-idx" aria-hidden="true">02</span>
+              <span class="platform-mark" aria-hidden="true"><svg width="19" height="19"><use href="#ic-discord"/></svg></span>
+              <div class="profile-info"><h3>Discord</h3><span class="unlisted" hidden>Не указано</span></div>
+              <button type="button" class="copy-action" data-copy-text="d1xample" aria-label="Скопировать ник Discord">Копировать</button>
+              <a target="_blank" rel="noopener noreferrer" hidden>Открыть <svg class="link-arrow" aria-hidden="true" width="14" height="14"><use href="#ic-arrow"/></svg></a>
+            </article>
+            <article class="forged has-link" data-platform="potato" data-hosts="discord.gg discord.com discordapp.com" data-name="Discord potato clnx">
+              <span class="row-idx" aria-hidden="true">03</span>
+              <span class="platform-mark" aria-hidden="true"><svg width="19" height="19"><use href="#ic-discord"/></svg></span>
+              <div class="profile-info"><h3>Discord potato clnx</h3><span class="unlisted" hidden>Не указано</span></div>
+              <a href="https://discord.gg/cE4nDvaNAY" target="_blank" rel="noopener noreferrer">Открыть <svg class="link-arrow" aria-hidden="true" width="14" height="14"><use href="#ic-arrow"/></svg></a>
+            </article>
+            <article class="forged has-link" data-platform="famq" data-hosts="discord.gg discord.com discordapp.com" data-name="My GTA 5 FAMQ">
+              <span class="row-idx" aria-hidden="true">04</span>
+              <span class="platform-mark" aria-hidden="true"><svg width="19" height="19"><use href="#ic-discord"/></svg></span>
+              <div class="profile-info"><h3>My GTA 5 FAMQ</h3><span class="unlisted" hidden>Не указано</span></div>
+              <a href="https://discord.gg/codeineqq" target="_blank" rel="noopener noreferrer">Открыть <svg class="link-arrow" aria-hidden="true" width="14" height="14"><use href="#ic-arrow"/></svg></a>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
